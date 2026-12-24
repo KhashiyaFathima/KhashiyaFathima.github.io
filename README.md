@@ -1,0 +1,3 @@
+# Khashiya Fathima S – Personal Portfolio
+
+Welcome to my personal portfolio! I am a final-year B.Tech Artificial Intelligence and Data Science student at Prathyusha Engineering College, passionate about Artificial Intelligence, Generative AI, Software Development, and Automation. This portfolio showcases my technical skills, internship experiences, projects, certifications, and achievements. I have hands-on experience with Java, Python, Spring Boot, Flask, MySQL, and AI/ML technologies. I am always eager to learn new technologies, build innovative solutions, and explore opportunities in software engineering and AI.
